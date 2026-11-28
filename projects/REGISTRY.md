@@ -150,6 +150,21 @@ The StopJuniorMode repository remains authoritative for SFJM protocol, protocol 
 
 Registration itself does not authorize mutation and does not imply adoption of every certified specialist. Current StopJuniorMode specialist adoption must be resolved from `projects/stopjuniormode/PROJECT_ADAPTER.md`.
 
+### Corretor Melhores Imóveis
+
+```text
+PROJECT_ID: corretormelhoresimoveis
+CANONICAL_NAME: Corretor Melhores Imóveis
+ALIASES:
+- CorretorMelhoresImoveis
+- corretormelhoresimoveis.com.br
+- www.corretormelhoresimoveis.com.br
+ADAPTER_PATH: projects/corretormelhoresimoveis/PROJECT_ADAPTER.md
+STATUS: ACTIVE
+```
+
+Registration locates the consumer only; wagnerjfjunior/corretormelhoresimoveis retains project truth and authority. Adopted roles are defined in its Project Adapter.
+
 ## 6. Change discipline
 
 Adding, removing, renaming or aliasing a project changes SES project-resolution behavior and must be reviewed as a versioned SES change.
